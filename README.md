@@ -31,6 +31,8 @@ Run the commands below from the project root. If you saved your checkpoint elsew
 
 ```powershell
 $env:BG_MODEL_PATH = "runs/full/best.pth"
+npm --prefix frontend ci
+npm --prefix frontend run build
 python -m uvicorn backend.main:app
 ```
 
