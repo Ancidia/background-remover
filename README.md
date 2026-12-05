@@ -2,6 +2,14 @@
 
 A local background-removal application based on the project brief. It merges DUTS-TR and DIS5K foreground masks, fine-tunes U²-Net in Jupyter, and serves transparent PNGs through FastAPI and React.
 
+## Where to find the main code
+
+| What | Where |
+| --- | --- |
+| Training | [`bgremove/train.py`](bgremove/train.py) — `run_training()` fine-tunes U²-Net, evaluates it, and saves the checkpoints. |
+| Inference | [`bgremove/model.py`](bgremove/model.py) — `predict_mask()` runs the trained model on an image. [`backend/main.py`](backend/main.py) calls it and returns a transparent PNG. |
+| Demo | [`frontend/src/main.jsx`](frontend/src/main.jsx) — React demo. [`background_removal.ipynb`](background_removal.ipynb) — notebook walkthrough and cutout preview. |
+
 ## Run the app
 
 Clone the repository or download and extract its source ZIP. Open a terminal in the directory that contains this README. Use Python 3.11 or 3.12 and Node.js 22.12 or newer.
