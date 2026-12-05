@@ -1,0 +1,6 @@
+-r requirements.txt
+pyarrow>=19,<27
+requests[socks]>=2.32,<3
+tqdm>=4.66,<5
+matplotlib>=3.8,<4
+jupyterlab>=4.3,<5

@@ -1,0 +1,57 @@
+{
+  "sources": {
+    "nobg/DUTS": {
+      "revision": "0b9868b8eaa0673ea5eae8514c8cd788751d2550",
+      "input": {
+        "train": 10553
+      }
+    },
+    "nobg/DIS5K": {
+      "revision": "3c632dedee16afc4f9c3285d12f7413f616cecfe",
+      "input": {
+        "DIS_TR": 3000,
+        "DIS_VD": 470
+      }
+    }
+  },
+  "merge": {
+    "seed": 42,
+    "duts_validation_fraction": 0.05,
+    "unique_pairs": 14012,
+    "omitted_exact_rgb_duplicates": 11,
+    "manifest_sha256": "df5a9c6d46b72f419245df0d597cea393ff01ee53de86fce7758362de61b2f41"
+  },
+  "groups": {
+    "train/dis5k": {
+      "pairs": 3000,
+      "portrait": 642,
+      "landscape": 2222,
+      "near-square": 136
+    },
+    "train/duts": {
+      "pairs": 10015,
+      "portrait": 2388,
+      "landscape": 6724,
+      "near-square": 903
+    },
+    "val/dis5k": {
+      "pairs": 470,
+      "portrait": 91,
+      "landscape": 359,
+      "near-square": 20
+    },
+    "val/duts": {
+      "pairs": 527,
+      "portrait": 123,
+      "landscape": 365,
+      "near-square": 39
+    }
+  },
+  "verified": [
+    "every file pair exists",
+    "paired dimensions agree with manifest",
+    "images are RGB JPEG",
+    "masks are grayscale PNG",
+    "unique IDs and decoded RGB digests"
+  ]
+}

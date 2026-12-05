@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+runs/
+outputs/
+frontend/node_modules/
+frontend/dist/
+weights/*.pth
+!weights/u2netp.pth
